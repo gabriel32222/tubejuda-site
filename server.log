@@ -1,0 +1,6 @@
+[WARN] The "pnpm" field in package.json is no longer read by pnpm. The following keys were ignored: "pnpm.patchedDependencies", "pnpm.overrides". See https://pnpm.io/settings for the new home of each setting.
+
+> tubejuda@1.0.0 start /home/ubuntu/tubejuda
+> NODE_ENV=production node dist/index.js
+
+Server running on http://localhost:3000/
